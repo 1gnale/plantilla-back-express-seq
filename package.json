@@ -1,0 +1,14 @@
+{
+  "name": "express-sequelize-mvc-backend",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^4.18.2",
+    "mysql2": "^3.9.4",
+    "sequelize": "^6.32.1"
+  }
+}
